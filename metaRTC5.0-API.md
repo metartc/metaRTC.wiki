@@ -7,41 +7,41 @@ metaRTC5.0版本提供了C++和纯C两种接口。
 # 纯C接口YangPeerConnection  
 
 头文件:include/yangrtc/YangPeerConnection.h  
-`typedef struct{
-	void* conn;
-	YangAVInfo* avinfo;
-	YangStreamConfig streamconfig;
-}YangPeer;
-
-typedef struct {
-	YangPeer peer;
-//初始化
-	void (*init)(YangPeer* peer);
-//从stun服务器取得外网ip和端口
-	int32_t (*requestStunServer)(YangPeer *peer);
-//生成本端sdp
-	int32_t (*createOffer)(YangPeer* peer, char **psdp);
-//交换sdp时，获取对端sdp后，生成本地sdp以回传回对端
-	int32_t (*createAnswer)(YangPeer* peer,char* answer);
-//http侦听信令侦听到请求后，生成http的answer sdp
-	int32_t (*createHttpAnswer)(YangPeer* peer,char* answer);
-//启动metaRTC开始webrtc
-	int32_t (*setRemoteDescription)(YangPeer* peer,char* sdp);
-//封装了srs/zlm的信令交换并启动metaRTC
-	int32_t (*connectSfuServer)(YangPeer* peer);
-//关闭metartc
-	int32_t (*close)(YangPeer* peer);
-//是否活连接
-	int32_t (*isAlive)(YangPeer* peer);
-//是否已经连接
-	int32_t (*isConnected)(YangPeer* peer);
-//推音频流
-	int32_t (*on_audio)(YangPeer* peer,YangFrame* audioFrame);
-//推视频流
-	int32_t (*on_video)(YangPeer* peer,YangFrame* videoFrame);
-//推送datachannel消息
-	int32_t (*on_message)(YangPeer* peer,YangFrame* msgFrame);
-//发送rtc系统消息
-	int32_t (*sendRtcMessage)(YangPeer* peer, YangRtcMessageType mess);
-}YangPeerConnection;
+typedef struct{  
+	void* conn;  
+	YangAVInfo* avinfo;  
+	YangStreamConfig streamconfig;  
+}YangPeer;  
+  
+typedef struct {  
+	YangPeer peer;  
+//初始化  
+	void (*init)(YangPeer* peer);  
+//从stun服务器取得外网ip和端口  
+	int32_t (*requestStunServer)(YangPeer *peer);  
+//生成本端sdp  
+	int32_t (*createOffer)(YangPeer* peer, char **psdp);  
+//交换sdp时，获取对端sdp后，生成本地sdp以回传回对端  
+	int32_t (*createAnswer)(YangPeer* peer,char* answer);  
+//http侦听信令侦听到请求后，生成http的answer sdp  
+	int32_t (*createHttpAnswer)(YangPeer* peer,char* answer);  
+//启动metaRTC开始webrtc  
+	int32_t (*setRemoteDescription)(YangPeer* peer,char* sdp);  
+//封装了srs/zlm的信令交换并启动metaRTC  
+	int32_t (*connectSfuServer)(YangPeer* peer);  
+//关闭metartc  
+	int32_t (*close)(YangPeer* peer);  
+//是否活连接  
+	int32_t (*isAlive)(YangPeer* peer);  
+//是否已经连接  
+	int32_t (*isConnected)(YangPeer* peer);  
+//推音频流  
+	int32_t (*on_audio)(YangPeer* peer,YangFrame* audioFrame);  
+//推视频流  
+	int32_t (*on_video)(YangPeer* peer,YangFrame* videoFrame);  
+//推送datachannel消息  
+	int32_t (*on_message)(YangPeer* peer,YangFrame* msgFrame);  
+//发送rtc系统消息  
+	int32_t (*sendRtcMessage)(YangPeer* peer, YangRtcMessageType mess);  
+}YangPeerConnection;  
 `
