@@ -44,4 +44,7 @@ typedef struct {
 //发送rtc系统消息  
 	int32_t (*sendRtcMessage)(YangPeer* peer, YangRtcMessageType mess);  
 }YangPeerConnection;  
-`
+
+# C++接口YangPeerConnection2
+头文件:include/yangrtc/YangPeerConnection2.h  
+
