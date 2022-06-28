@@ -4,7 +4,7 @@ metaRTC5.0版本 API进行了重构，本篇文章将介绍webrtc传输调用流
 
 metaRTC5.0版本提供了C++和纯C两种接口。  
 
-# 纯C接口YangPeerConnection  
+# 纯C接口(pure C API)YangPeerConnection  
 
 头文件:include/yangrtc/YangPeerConnection.h  
 
@@ -50,7 +50,7 @@ typedef struct {
 
 
 
-# C++接口YangPeerConnection2
+# C++接口(C++ API)YangPeerConnection2
 
 头文件:include/yangrtc/YangPeerConnection2.h  
 
