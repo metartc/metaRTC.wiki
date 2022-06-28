@@ -47,4 +47,41 @@ typedef struct {
 
 # C++接口YangPeerConnection2
 头文件:include/yangrtc/YangPeerConnection2.h  
-
+class YangPeerConnection2 {  
+public:  
+	YangPeerConnection2(YangAVInfo* avinfo,YangStreamConfig* streamConfig);  
+	virtual ~YangPeerConnection2();  
+	YangStreamConfig* streamConfig;  
+public:  
+//初始化  
+	void init();  
+//从stun服务器取得外网ip和端口  
+	int32_t requestStunServer();  
+//生成本端sdp  
+	int32_t createOffer( char **psdp);  
+//交换sdp时，获取对端sdp后，生成本地sdp以回传回对端  
+	int32_t createAnswer(char* answer);  
+//http侦听信令侦听到请求后，生成http的answer sdp  
+	int32_t createHttpAnswer(char* answer);  
+//启动metaRTC开始webrtc  
+	int32_t setRemoteDescription(char* sdp);  
+//封装了srs/zlm的信令交换并启动metaRTC  
+	int32_t connectSfuServer();  
+//关闭metartc  
+	int32_t close();  
+//是否活连接  
+	int32_t isAlive();  
+//是否已经连接  
+	int32_t isConnected();  
+//推音频流  
+	int32_t on_audio(YangFrame* audioFrame);  
+//推视频流  
+	int32_t on_video(YangFrame* videoFrame);  
+//推送datachannel消息  
+	int32_t on_message(YangFrame* msgFrame);  
+//发送rtc系统消息  
+	int32_t sendRtcMessage( YangRtcMessageType mess);  
+  
+private:  
+	YangPeerConnection m_conn;  
+};  
