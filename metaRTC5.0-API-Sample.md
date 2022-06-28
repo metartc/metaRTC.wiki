@@ -3,13 +3,6 @@
 ## 配置参数
 
 **参数在YangStreamConfig和YangAVInfo两个struct中**  
-libmetartc5/src/yangp2p/YangP2pRtc.cpp中代码样例    
-
-# 接口调用流程及例子
-
-## 配置参数
-
-**参数在YangStreamConfig和YangAVInfo两个struct中**  
 libmetartc5/src/yangp2p/YangP2pRtc.cpp中代码样例
 
 	 
@@ -97,9 +90,9 @@ YangPeerConnection* sh=(YangPeerConnection*)calloc(sizeof(YangPeerConnection),1)
     ret=sh->connectSfuServer(&sh->peer)  
 
 //4.执行程序后，销毁对象  
-		sh->close(&sh->peer);  
-		yang_destroy_peerConnection(sh);  
-		yang_free(sh);  
+    sh->close(&sh->peer);  
+    yang_destroy_peerConnection(sh);  
+    yang_free(sh);  
 ```
 
 ## C++接口调用例子(C++ sample)
@@ -127,7 +120,7 @@ sh->init();
     ret=sh->setRemoteDescription(remoteSdp);
 
 //4.执行程序后，销毁对象
-        sh->close();
-		yang_delete(sh);
+    sh->close();
+    yang_delete(sh);
 ```
 
