@@ -1,15 +1,15 @@
 # 接口调用流程及例子
 ## 配置参数
-**参数在YangStreamConfig和YangAVInfo两个struct中**
-libmetartc5/src/yangp2p/YangP2pRtc.cpp中代码样例  
+**参数在YangStreamConfig和YangAVInfo两个struct中**  
+libmetartc5/src/yangp2p/YangP2pRtc.cpp中代码样例    
+  
 void g_p2p_rtcrecv_sendData(void* context,YangFrame* frame){  
 	YangP2pRtc* rtcHandle=(YangP2pRtc*)context;  
     rtcHandle->publishMsg(frame);  
 }  
 void g_p2p_rtcrecv_sslAlert(void* context,int32_t uid,char* type,char* desc){  
 	if(context==NULL||type==NULL||desc==NULL) return;  
-	YangP2pRtc* rtc=(YangP2pRtc*)context;  
-  
+	YangP2pRtc* rtc=(YangP2pRtc*)context;    
 	if(strcmp(type,"warning")==0&&strcmp(desc,"CN")==0){  
 		rtc->removePeer(uid);  
 	}  
@@ -55,6 +55,7 @@ int32_t YangP2pRtc::connectPeer(int32_t nettype, string server,int32_t localPort
 	sh->peer.streamconfig.recvCallback.receiveMsg=g_p2p_rtcrecv_receiveMsg;  
 	
 }  
+  
 ## 纯C接口调用例子(pure C sample)
 YangPeerConnection* sh=(YangPeerConnection*)calloc(sizeof(YangPeerConnection),1);  
 ....配置参数..  
