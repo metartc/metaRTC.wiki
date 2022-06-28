@@ -7,12 +7,14 @@ metaRTC5.0版本提供了C++和纯C两种接口。
 # 纯C接口YangPeerConnection  
 
 头文件:include/yangrtc/YangPeerConnection.h  
+
+```
 typedef struct{  
 	void* conn;  
 	YangAVInfo* avinfo;  
 	YangStreamConfig streamconfig;  
 }YangPeer;  
-  
+
 typedef struct {  
 	YangPeer peer;  
 //初始化  
@@ -44,9 +46,15 @@ typedef struct {
 //发送rtc系统消息  
 	int32_t (*sendRtcMessage)(YangPeer* peer, YangRtcMessageType mess);  
 }YangPeerConnection;  
+```
+
+
 
 # C++接口YangPeerConnection2
+
 头文件:include/yangrtc/YangPeerConnection2.h  
+
+```
 class YangPeerConnection2 {  
 public:  
 	YangPeerConnection2(YangAVInfo* avinfo,YangStreamConfig* streamConfig);  
@@ -81,7 +89,9 @@ public:
 	int32_t on_message(YangFrame* msgFrame);  
 //发送rtc系统消息  
 	int32_t sendRtcMessage( YangRtcMessageType mess);  
-  
+
 private:  
 	YangPeerConnection m_conn;  
 };  
+```
+
