@@ -5,9 +5,12 @@
 **参数在YangStreamConfig和YangAVInfo两个struct中**  
 `libmetartc5/src/yangp2p/YangP2pRtc.cpp中代码样例    `
 
-`void g_p2p_rtcrecv_sendData(void* context,YangFrame* frame){  
-	YangP2pRtc* rtcHandle=(YangP2pRtc*)context;  
+`void g_p2p_rtcrecv_sendData(void* context,YangFrame* frame){
+
+	YangP2pRtc* rtcHandle=(YangP2pRtc*)context;
+ 
     rtcHandle->publishMsg(frame);  
+
 }  `
 void g_p2p_rtcrecv_sslAlert(void* context,int32_t uid,char* type,char* desc){  
 	if(context==NULL||type==NULL||desc==NULL) return;  
