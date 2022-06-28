@@ -5,7 +5,7 @@
 **参数在YangStreamConfig和YangAVInfo两个struct中**  
 libmetartc5/src/yangp2p/YangP2pRtc.cpp中代码样例    
 
-`void g_p2p_rtcrecv_sendData(void* context,YangFrame* frame){  
+void g_p2p_rtcrecv_sendData(void* context,YangFrame* frame){  
 	YangP2pRtc* rtcHandle=(YangP2pRtc*)context;  
     rtcHandle->publishMsg(frame);  
 }  
@@ -25,15 +25,15 @@ void g_p2p_rtcrecv_receiveVideo(void* user,YangFrame *videoFrame){
 	if(user==NULL || videoFrame==NULL) return;  
     YangP2pRtc* rtcHandle=(YangP2pRtc*)user;  
 	rtcHandle->receiveVideo(videoFrame);  
-}`  
+}  
 
-`void g_p2p_rtcrecv_receiveMsg(void* user,YangFrame *msgFrame){  
+void g_p2p_rtcrecv_receiveMsg(void* user,YangFrame *msgFrame){  
 	if(user==NULL) return;`  
 
 	YangP2pRtc* rtcHandle=(YangP2pRtc*)user;  
 	rtcHandle->receiveMsg(msgFrame);  
 
-`}`  
+} 
 
 int32_t YangP2pRtc::connectPeer(int32_t nettype, string server,int32_t localPort,int32_t pport,string app,string stream) {  
 	int32_t ret = 0;  
