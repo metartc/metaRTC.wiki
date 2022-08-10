@@ -102,10 +102,6 @@ sh->init();
 //2.生成本端sdp，注意：srs和zlm调用不需要这一步   
 	char* localSdp;
 	char* remoteSdp=(char*)calloc(12*1000,1);
-     //stun请求,连接srs和zlm不需要
-	if(m_context->avinfo.rtc.hasIceServer){
-	if(sh->requestStunServer()!=Yang_Ok) yang_error("request stun server fail!");
-	}
 	sh->createOffer(&localSdp);
 
 
