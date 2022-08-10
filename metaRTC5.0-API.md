@@ -4,7 +4,7 @@ metaRTC5.0版本 API进行了重构，本篇文章将介绍webrtc传输调用流
 
 metaRTC5.0版本提供了C++和纯C两种接口。  
 # ICE设置
-iceCandidateType参数可以在配置文件中配置，也可以在程序中赋值。  
+iceCandidateType参数可以在配置文件yang_config.ini中配置，也可以在程序中赋值。  
 iceCandidateType=0 //0:host 1:stun 2:turn  
 ```
 [rtc]  
