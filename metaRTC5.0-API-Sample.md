@@ -77,10 +77,6 @@ YangPeerConnection* sh=(YangPeerConnection*)calloc(sizeof(YangPeerConnection),1)
 //2.生成本端sdp，srs和zlm调用不需要这一步，p2p需要  
 	char* localSdp;  
 	char* remoteSdp=(char*)calloc(12*1000,1);  
-     //stun请求  
-	if(m_context->avinfo.rtc.hasIceServer){  
-	if(sh->requestStunServer(&sh->peer)!=Yang_Ok) yang_error("request stun server fail!");  
-	}  
 	sh->createOffer(&sh->peer, &localSdp);  
 
 //3.取得对端或者sfu服务器的sdp后，启动metartc  
