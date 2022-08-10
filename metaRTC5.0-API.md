@@ -3,6 +3,20 @@
 metaRTC5.0版本 API进行了重构，本篇文章将介绍webrtc传输调用流程和例子。  
 
 metaRTC5.0版本提供了C++和纯C两种接口。  
+# ICE设置
+iceCandidateType参数可以在配置文件中配置，也可以在程序中赋值。  
+iceCandidateType=0 //0:host 1:stun 2:turn  
+
+`[rtc]`
+`usingDatachannel=0`
+`iceServerIP=10.42.0.1`
+`iceUsingLocalIp=0`
+`iceLocalIP=192.168.1.102`
+`iceCandidateType=0 //0:hots 1:stun 2:turn`
+`iceStunPort=3478`
+`iceServerIP=10.42.0.171`
+`iceUserName=metartc`
+`icePassword=metartc`
 
 # 纯C接口(pure C API)YangPeerConnection  
 
@@ -18,9 +32,7 @@ typedef struct{
 typedef struct {  
 	YangPeer peer;  
 //初始化  
-	void (*init)(YangPeer* peer);  
-//从stun服务器取得外网ip和端口  
-	int32_t (*requestStunServer)(YangPeer *peer);  
+	void (*init)(YangPeer* peer);   
 //生成本端sdp  
 	int32_t (*createOffer)(YangPeer* peer, char **psdp);  
 //交换sdp时，获取对端sdp后，生成本地sdp以回传回对端  
@@ -63,8 +75,6 @@ public:
 public:  
 //初始化  
 	void init();  
-//从stun服务器取得外网ip和端口  
-	int32_t requestStunServer();  
 //生成本端sdp  
 	int32_t createOffer( char **psdp);  
 //交换sdp时，获取对端sdp后，生成本地sdp以回传回对端  
