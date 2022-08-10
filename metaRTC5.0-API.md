@@ -6,18 +6,18 @@ metaRTC5.0版本提供了C++和纯C两种接口。
 # ICE设置
 iceCandidateType参数可以在配置文件中配置，也可以在程序中赋值。  
 iceCandidateType=0 //0:host 1:stun 2:turn  
-
-`[rtc]`
-`usingDatachannel=0`
-`iceServerIP=10.42.0.1`
-`iceUsingLocalIp=0`
-`iceLocalIP=192.168.1.102`
-`iceCandidateType=0 //0:hots 1:stun 2:turn`
-`iceStunPort=3478`
-`iceServerIP=10.42.0.171`
-`iceUserName=metartc`
-`icePassword=metartc`
-
+```
+[rtc]  
+usingDatachannel=0  
+iceServerIP=10.42.0.1  
+iceUsingLocalIp=0  
+iceLocalIP=192.168.1.102  
+iceCandidateType=0 //0:hots 1:stun 2:turn  
+iceStunPort=3478  
+iceServerIP=10.42.0.171  
+iceUserName=metartc  
+icePassword=metartc  
+```
 # 纯C接口(pure C API)YangPeerConnection  
 
 头文件:include/yangrtc/YangPeerConnection.h  
