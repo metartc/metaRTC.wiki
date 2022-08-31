@@ -8,7 +8,7 @@ iceCandidateType参数可以在配置文件yang_config.ini中配置，也可以�
 iceCandidateType=0 //0:host 1:stun 2:turn  
 ```
 [rtc]  
-usingDatachannel=0  
+enableDatachannel=0  
 iceServerIP=10.42.0.1  
 iceUsingLocalIp=0  
 iceLocalIP=192.168.1.102  
