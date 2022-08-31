@@ -1,6 +1,8 @@
 # compile the tutorial 编译教程
 ### Video Compilation Tutorial 视频编译教程
 https://www.bilibili.com/video/BV1d3411r742/  
+### metaRTC3.0稳定版本编译指南
+https://blog.csdn.net/m0_56595685/article/details/124510293  
 ### metaRTC+mbedtls实现android平台上更高效的webrtc
 https://zhuanlan.zhihu.com/p/553279398  
 ### metaRTC5.0实现webrtc的TURN支持
