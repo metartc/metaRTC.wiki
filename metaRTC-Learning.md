@@ -1,6 +1,14 @@
 # compile the tutorial 编译教程
 ### Video Compilation Tutorial 视频编译教程
 https://www.bilibili.com/video/BV1d3411r742/  
+### metaRTC+mbedtls实现android平台上更高效的webrtc
+https://zhuanlan.zhihu.com/p/553279398  
+### metaRTC5.0实现webrtc的TURN支持
+https://blog.csdn.net/m0_56595685/article/details/126233874  
+### metaRTC5.0新版本支持mbedtls(PolarSSL)
+https://blog.csdn.net/m0_56595685/article/details/126125318
+### metaRTC实现君正/瑞芯微/MSTAR/海思等芯片的纯C的webrtc版IPC
+https://blog.csdn.net/m0_56595685/article/details/125950148
 ### metaRTC4.0与浏览器webrtc的P2P音视频对讲demo
 https://blog.csdn.net/m0_56595685/article/details/124784019  
 ### metaRTC实现webrtc的P2P应用之音视频对讲和视频会议
