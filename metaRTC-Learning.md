@@ -3,6 +3,8 @@
 https://www.bilibili.com/video/BV1d3411r742/  
 ### metaRTC编译和调试指南
 https://blog.csdn.net/m0_56595685/article/details/124510293  
+https://blog.csdn.net/m0_56595685/article/details/122139482   
+https://blog.csdn.net/m0_56595685/article/details/122010285  
 ### metaRTC+mbedtls实现android平台上更高效的webrtc
 https://zhuanlan.zhihu.com/p/553279398  
 ### metaRTC5.0实现webrtc的TURN支持
@@ -23,9 +25,6 @@ https://blog.csdn.net/m0_56595685/article/details/124015458
 https://blog.csdn.net/m0_56595685/article/details/123657024  
 ### metaRTC(ARM linux64)编译指南
 https://blog.csdn.net/m0_56595685/article/details/123900651  
-### MetaRTC Embedded Webrtc Programming Guide  metaRTC嵌入式webrtc编程指南 
-https://blog.csdn.net/m0_56595685/article/details/122139482   
-https://blog.csdn.net/m0_56595685/article/details/122010285  
 ### metaRTC搭建视频会议
 https://blog.csdn.net/m0_56595685/article/details/122775443  
 ### 搭建低延迟并节省一半码率的H265的webrtc应用
