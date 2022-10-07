@@ -15,7 +15,7 @@
 13. a variety of processing of sound and images is realized 实现了声音和图像多种处理。
 14. professional camera gimbal control with multi-lens guide switching 专业摄像头的云台控制与多镜头导播切换。
 15. supports both 32-bit and 64-bit programming 支持32位和64位编程。
-## 应用范围
+# 应用范围
 
 音视频应用： 视频会议/录播直播/直播互动 IPC/云游戏/云3D/元宇宙RTC  
 
