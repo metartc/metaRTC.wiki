@@ -37,7 +37,8 @@ Open the metapushstream6 project with QT and compile it
 ![图片](https://github.com/metartc/metaRTC/assets/87118023/942ca29d-9c9d-40ff-a2d3-0fe62244ee32)
 **The New Video Room User window pops up**  
 
-![图片](https://github.com/metartc/metaRTC/assets/87118023/a194853f-850c-4354-b2d3-e1ceee065849)
+![图片](https://github.com/metartc/metaRTC/assets/87118023/fee12cf8-9bc7-4b34-bc54-7c875f22fc34)
+
 
 **After modifying the simple whip server IP, click the start button to push the stream**  
 
