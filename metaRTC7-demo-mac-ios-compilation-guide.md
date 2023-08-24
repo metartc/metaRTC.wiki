@@ -21,7 +21,11 @@ Enter the directory bin/app_debug after successful compilation
 Click to display the package content, enter the Contents/MacOS directory, copy the yang_config.ini configuration file here, and the generated log file yang_log.log is also here.  
 ![图片](https://github.com/metartc/metaRTC/assets/87118023/7a667fc6-4c3c-4d2b-9698-e49bae0a5650)
 
+Click the debug button in the lower left corner of QT to start the debug operation  
+![图片](https://github.com/metartc/metaRTC/assets/87118023/5b07bdf5-6b5f-4c11-93e0-10b460a3c918)
 
+# cmake compile
+./cmake_lib_x64.sh
 
 
 
