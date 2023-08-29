@@ -1,6 +1,8 @@
 # compile the tutorial 编译教程
 ### Video Compilation Tutorial 视频编译教程
 https://www.bilibili.com/video/BV1De4y1b7Nc  
+### metaRTC7 demo mac ios compilation guide
+https://github.com/metartc/metaRTC/wiki/metaRTC7-demo-mac-ios-compilation-guide
 ### metaRTC编译和调试指南
 https://blog.csdn.net/m0_56595685/article/details/124510293  
 https://blog.csdn.net/m0_56595685/article/details/122139482   
