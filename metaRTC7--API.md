@@ -9,12 +9,20 @@
 
 `//0:host 1:stun 2:turn`  
    `YangIceCandidateType (*getIceCandidateType)(YangPeer* peer);`  
+`//add audio track`  
+	`int32_t (*addAudioTrack)(YangPeer* peer,YangAudioCodec codec);`  
+`//add video track`  
+	`int32_t (*addVideoTrack)(YangPeer* peer,YangVideoCodec codec);`  
+`//set direction`  
+	`int32_t (*addTransceiver)(YangPeer* peer,YangRtcDirection direction);`  
 `//create local sdp`  
 	`int32_t (*createOffer)(YangPeer* peer, char **psdp);`  
 `//When exchanging sdp, after obtaining the peer sdp, generate a local sdp to send back to the peer`  
 	`int32_t (*createAnswer)(YangPeer* peer,char* answer);`  
 `//After the http listening signal listens to the request, generate the answer sdp of http`  
-	`int32_t (*createHttpAnswer)(YangPeer* peer,char* answer);`  
+	`int32_t (*createHttpAnswer)(YangPeer* peer,char* answer);`    
+`// create datachnnel `  
+    `int32_t (*createDataChannel)(YangPeer* peer);`  
 `//set remote peer sdp`  
 	`int32_t (*setRemoteDescription)(YangPeer* peer,char* sdp);`  
 `//Encapsulates the signaling exchange of srs/zlm and starts metaRTC`  
