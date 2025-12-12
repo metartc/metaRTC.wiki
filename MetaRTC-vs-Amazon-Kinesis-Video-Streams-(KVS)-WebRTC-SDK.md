@@ -103,7 +103,7 @@ KVS-WebRTC is a cloud-dependent streaming tool.
 # 4. Performance Comparison
 
 ## Latency
-- **MetaRTC:** 80–200 ms end-to-end  
+- **MetaRTC:** 50–200 ms end-to-end  
 - **KVS-WebRTC:** 300–800 ms (because all signaling and often media flows through AWS)
 
 ## Resource Usage
