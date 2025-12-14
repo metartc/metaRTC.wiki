@@ -7,7 +7,7 @@
 [MetaRTC-vs-Amazon-Kinesis-Video-Streams-(KVS)-WebRTC-SDK](https://github.com/metartc/metaRTC/wiki/MetaRTC-vs-Amazon-Kinesis-Video-Streams-(KVS)-WebRTC-SDK) 
 
 ## metaRTC Tutorial
-###metaRTC7 API
+### metaRTC7 API
 https://github.com/metartc/metaRTC/wiki/metaRTC7--API
 ### metaRTC7 demo mac ios compilation guide
 https://github.com/metartc/metaRTC/wiki/metaRTC7-demo-mac-ios-compilation-guide
