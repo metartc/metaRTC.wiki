@@ -1,3 +1,57 @@
+# Parameter
+    typedef struct YangRtcInfo {
+      yangbool isControlled;
+      yangbool enableSdpCandidate;
+
+      int32_t  sessionTimeout;
+      int32_t  iceCandidateType;
+
+      YangIceTransportPolicy iceTransportPolicy;
+
+      int32_t  iceServerPort;
+
+      int32_t  rtcSocketProtocol;
+      int32_t  turnSocketProtocol;
+
+      int32_t  rtcPort;
+      int32_t  rtcLocalPort;
+
+      int32_t turnReqInterval;
+      int32_t maxTurnWaitTime;
+
+      char iceServerIP[64];
+      char iceUserName[32];
+      char icePassword[64];
+    }YangRtcInfo;
+  
+    typedef struct{  
+       int32_t uid;  
+       int32_t userId;  
+       int32_t remotePort;  
+       int32_t mediaServer;  
+       YangIceMode iceMode;  
+       YangIpFamilyType familyType;  
+       YangRtcDirection direction;  
+       char remoteIp[64];  
+       YangRtcInfo rtc;  
+       YangPushAudioInfo pushAudio;  
+       YangPushVideoInfo pushVideo;  
+    }YangPeerInfo;  
+   
+    typedef struct  {  
+      YangSslCallback sslCallback;  
+      YangRtcCallback rtcCallback;  
+      //receive audio/video/msg data callback  
+      YangReceiveCallback recvCallback;  
+      YangIceCallback iceCallback;  
+    }YangPeerCallback;  
+# ICE 
+    YangPeer peerInfo;
+    peerInfo.rtc.iceServerIP//stun and turn server ip
+    peerInfo.rtc.iceServerPort//port
+    peerInfo.rtc.iceUserName//username
+    peerInfo.rtc.icePassword/password
+# API 
     typedef struct{  
     	void* conn;
         YangPeerInfo peerInfo;
