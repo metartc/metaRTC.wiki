@@ -1,7 +1,7 @@
     typedef struct{  
-    	void* conn;  
-    	YangAVInfo* avinfo;  
-    	YangStreamConfig streamconfig;  
+    	void* conn;
+        YangPeerInfo peerInfo;
+        YangPeerCallback peerCallback; 
     }YangPeer;  
     
     typedef struct {  
