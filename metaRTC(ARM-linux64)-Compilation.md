@@ -1,6 +1,6 @@
 # metaRTC(ARM linux64) Compilation
 If you only need the transport module, you only need openssl/srtp2/usrsctp.  
-[Third-party library download](https://github.com/metartc/metaRTC/releases/tag/v7.0-b6). 
+[Third-party library download](https://github.com/metartc/metaRTC/wiki/Third%E2%80%90party-library-download) 
 # openssl
     export CC=/usr/bin/aarch64-linux-gnu-gcc
     ./Configure linux-aarch64
