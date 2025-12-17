@@ -19,9 +19,10 @@ Subsequent versions of MetaRTC 7.0 will focus on H.265/AV1 applications, vigorou
     YangAVInfo avinfo;
     avinfo.video.videoEncoderType=Yang_VED_H265;
 
-Or the configuration file yang_config.ini
-[video]
-videoEncoderType=1
+Or the configuration file yang_config.ini  
+
+    [video]
+    videoEncoderType=1
 
 # SDP
     m=video 9 UDP/TLS/RTP/SAVPF 49
@@ -46,11 +47,12 @@ H265 Parameter:a=fmtp:49 level-id=93;profile-id=1;tier-flag=0;tx-mode=SRST
 
 
 ## profile-id
- 1. | Main Profile (MP)  | Mainstream application | universal video    
- -- | ------------------ | ------------------- ---| --------------     
- 2. | Main 10 Profile    | 10-bit 4:2:0           | HDR 4K/HDR content 
 
-
+1 | Main Profile(MP) | Mainstream application | universal video  
+-- | -- | -- | --
+2 |Main 10 Profile | 10-bit 4:2:0,supports HDR |  4K/HDR content 
+3 | Main Still Picture | Still images | photos
+4 | Range Extensions | Extended range supports 4:2:2 and 4:4:4 | professional production
 ## tier-flag
 
     0：Main Tier
