@@ -1,5 +1,5 @@
 # Download compressed files
-[Third-party library download](https://github.com/metartc/metaRTC/releases/tag/v7.0-b6).  
+[Third-party library download](https://github.com/metartc/metaRTC/releases/tag/v7.0-b6)  
 # Download from official website
 [openssl](https://github.com/openssl/openssl)  
 [mbedtls](https://github.com/Mbed-TLS/mbedtls)  
