@@ -10,9 +10,9 @@
 ### metaRTC7 API
 https://github.com/metartc/metaRTC/wiki/metaRTC7--API  
 https://github.com/metartc/metaRTC/wiki/metaRTC-7.0-API-Programming-Guide
-### metaRTC7 Compilation Guide
-https://github.com/metartc/metaRTC/wiki/metaRTC-Compilation-Guide  
-https://github.com/metartc/metaRTC/wiki/metaRTC(ARM-linux64)-Compilation-Guide
+### metaRTC7 Compilation 
+https://github.com/metartc/metaRTC/wiki/metaRTC-Compilation  
+https://github.com/metartc/metaRTC/wiki/metaRTC(ARM-linux64)-Compilation
 ### metaRTC7 Programming guide
 https://github.com/metartc/metaRTC/wiki/metaRTC7-H265-HEVC-Programming-Guide
 https://github.com/metartc/metaRTC/wiki/metaRTC7-Mac-iOS-Programming-Guide  
