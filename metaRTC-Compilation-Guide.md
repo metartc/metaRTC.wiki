@@ -9,7 +9,7 @@
     ./cmake_mips32.sh  
 # arm32/arm64
     ./cmake_arm.sh  
-    ./cmake_x64.sh 
+    ./cmake_arm64.sh 
 # arm64-v8a armeabi x86_64
     ./cmake_android.sh  
 ## Qt
