@@ -1,7 +1,7 @@
-Overview
+# Overview
 
 We are thrilled to announce the launch of MetaRTC 8.0! As a high-performance, cross-platform real-time communication SDK based on the WebRTC standard, MetaRTC 8.0 achieves significant breakthroughs in architecture design, protocol support, and platform compatibility, providing developers with a more powerful and flexible real-time audio and video communication solution.
-🚀 Key New Features
+# 🚀 Key New Features
 1. Completely Optimized New Architecture
 
     Modular Refactoring: Adopts a brand-new modular architecture design, decoupling functional components for easier customization and expansion.
@@ -58,7 +58,7 @@ We are thrilled to announce the launch of MetaRTC 8.0! As a high-performance, cr
 
     Fallback Mechanism: Supports intelligent UDP/TCP switching to comprehensively improve connection reliability.
 
-📋 Platform Compatibility
+# 📋 Platform Compatibility
 Supported Operating Systems
 
     Desktop Systems: Windows 7+, macOS 10.12+, Linux (Ubuntu 16.04+, CentOS 7+)
@@ -81,7 +81,7 @@ Hardware Architectures
 
     LoongArch
 
-🔧 Development Features
+# 🔧 Development Features
 API Improvements
 
     Unified Interface: Provides completely consistent cross-platform APIs, significantly reducing platform adaptation efforts.
@@ -98,7 +98,7 @@ Development Tools
 
     Comprehensive Documentation: API documentation coverage exceeds 95%, accompanied by detailed developer guides.
 
-🎯 Application Scenarios
+# 🎯 Application Scenarios
 1. AI Large Model Terminal Devices
 
     Smart Robots: Enables real-time video interaction, remote precise control, and efficient multi-robot collaboration.
@@ -137,7 +137,7 @@ Development Tools
 
     Telemedicine: Supports medical imaging transmission and remote consultations.
 
-🔄 Migration Guide
+# 🔄 Migration Guide
 Upgrading from MetaRTC 7.x
 
     API Changes: Some APIs have been refactored; please refer to the official migration documentation.
@@ -156,7 +156,7 @@ Backward Compatibility
 
     Supports automatic conversion of old version configuration files.
 
-🔍 In-depth Technical Highlights
+# 🔍 In-depth Technical Highlights
 Optimizations for New Scenarios
 
     AI Terminal Optimization:
