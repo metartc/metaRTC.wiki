@@ -1,11 +1,3 @@
-# Overview
-
-With the widespread adoption of high-definition video, H.264 video encoding has become outdated, and H.265/AV1 has become the best choice for high-definition video. MetaRTC is the earliest and most mature open-source SDK for H.265 WebRTC.  
-
-As Chrome version 136 began supporting H.265 decoding, WebRTC entered the H.265/AV1 era. The latest version of MetaRTC 7.0 has fixed bugs in its integration with Chrome H.265, and the new version is fully compatible with Chrome WebRTC H.265.  
-
-Subsequent versions of MetaRTC 7.0 will focus on H.265/AV1 applications, vigorously strengthening the WebRTC H.265/AV1 ecosystem.
-
 # Parameter settings
     typedef enum YangVideoCodec{
     	Yang_VED_H264,
