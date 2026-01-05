@@ -1,19 +1,21 @@
-# Overview
-
-The latest version of metaRTC, 7.0, improves support for Mac and iOS. iOS voice is implemented using audioUnit, while Mac voice is implemented using pure CoreAudio. New support for videoToolBox video encoding and decoding has been added.
-
 # Library Compilation
 ## iOS Compilation
 
     sh cmake_lib_ios.sh
  
     #cmake_lib_ios.sh
-    cd libmetartccore7
-    ./cmake_ios64.sh
-    cd ../libyangwhip7
-    ./cmake_ios64.sh
-    cd ../libmetartc7
-    ./cmake_ios64.sh
+    yang_main_os=7
+    yang_main_bit=64
+    yang_main_pic=0
+
+    cd libyangutil8
+    ./cmake_build.sh ${yang_main_os} ${yang_main_bit} ${yang_main_pic}
+    cd ../libmetartccore8
+    ./cmake_build.sh ${yang_main_os} ${yang_main_bit} ${yang_main_pic}
+    cd ../libyangwhip8
+    ./cmake_build.sh ${yang_main_os} ${yang_main_bit} ${yang_main_pic}
+    cd ../libmetartc8
+    ./cmake_build.sh ${yang_main_os} ${yang_main_bit} ${yang_main_pic}
 
 ## Mac Compilation
     #cmake arch
@@ -42,11 +44,10 @@ The latest version of metaRTC, 7.0, improves support for Mac and iOS. iOS voice 
 
 ## Demo Compilation
 
-demo/metapushstream7 and demo/metaplayer7 already support Qt6.
-Streaming demo metapushstream7
-
-<img width="1833" height="1000" alt="image" src="https://github.com/user-attachments/assets/9ce6897a-9a35-4cbb-b925-b8211f85604d" />
-Open the file CMakeLists.txt in Qt. On macOS, you need to use CMake to compile.
+demo/metapushstream8 and demo/metaplayer8  
+Streaming demo metapushstream8  
+  
+Open the file CMakeLists.txt in Qt. On macOS, you need to use CMake to compile.  
 
 # MAC/iOS Video Encoding and Decoding
 ## Video Encoding
