@@ -10,6 +10,7 @@
 
 ## metaRTC Tutorial
 ### metaRTC8 API
+https://github.com/metartc/metaRTC/wiki/metaRTC8--API  
 https://github.com/metartc/metaRTC/wiki/metaRTC8-P2P-Programming-Guide  
 https://github.com/metartc/metaRTC/wiki/metaRTC-8.0-API-Programming-Guide
 ### metaRTC7 API
