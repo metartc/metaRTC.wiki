@@ -20,7 +20,7 @@ https://github.com/metartc/metaRTC/wiki/metaRTC-Compilation
 https://github.com/metartc/metaRTC/wiki/metaRTC(ARM-linux64)-Compilation  
 https://github.com/metartc/metaRTC/wiki/metaRTC7-mbedtls(PolarSSL)-Compilation
 ### metaRTC Programming guide
-https://github.com/metartc/metaRTC/wiki/metaRTC7-H265-HEVC-Programming-Guide  
+https://github.com/metartc/metaRTC/wiki/metaRTC-H265-HEVC-Programming-Guide  
 https://github.com/metartc/metaRTC/wiki/metaRTC-Mac-iOS-Programming-Guide  
 https://github.com/metartc/metaRTC/wiki/metaRTC-demo-mac-ios-compilation-guide  
 https://github.com/metartc/metaRTC/wiki/metaRTC-datachannel-programming-guide
