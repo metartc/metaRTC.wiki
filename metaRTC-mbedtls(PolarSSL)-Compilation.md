@@ -1,4 +1,4 @@
-# metaRTC7 mbedtls(PolarSSL) Compilation
+# metaRTC mbedtls(PolarSSL) Compilation
 mbed TLS (PolarSSL) is an implementation of the TLS and SSL protocols. Compared to OpenSSL, mbed TLS is more suitable for small embedded devices and has better performance. MetaRTC supports mbedTLS 2.0 and mbedTLS 3.0.
 # mbedtls Compilation
 Modify the parameters in mbedtls/mbedtls_config.h (mbedtls 3.0) and mbedtls/config.h (mbedtls 2.0) 
