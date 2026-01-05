@@ -1,8 +1,10 @@
 ## MetaRTC Overview
 * Code once run everywhere, A pure C version of webRTC
 * The easiest WebRTC stack for embedded / IoT / robotics devices  
-* Linux/RTOS/Windows/Mac/Android/IOS
-  
+* Linux/RTOS/Windows/Mac/Android/IOS  
+## metaRTC8.0
+[metaRTC 8.0 Official Release](https://github.com/metartc/metaRTC/wiki/metaRTC-8.0-Official-Release)  
+
 ## metaRTC VS KVS
 [MetaRTC-vs-Amazon-Kinesis-Video-Streams-(KVS)-WebRTC-SDK](https://github.com/metartc/metaRTC/wiki/MetaRTC-vs-Amazon-Kinesis-Video-Streams-(KVS)-WebRTC-SDK) 
 
