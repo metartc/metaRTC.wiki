@@ -19,7 +19,7 @@
     }
     
     void YangRtcDemo::onIceCandidate(int32_t  uid,char* candidateStr){
-    	//get the candidate and send it to the remote peer
+    	//get local cadidateStr
     }
     ......
     
