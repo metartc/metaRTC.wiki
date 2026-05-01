@@ -4,6 +4,9 @@
 * Linux/RTOS/Windows/Mac/Android/IOS  
 ## metaRTC8.0
 [metaRTC 8.0 Official Release](https://github.com/metartc/metaRTC/wiki/metaRTC-8.0-Official-Release)  
+[metaRTC8 Successfully Adapts to RTOS](https://github.com/metartc/metaRTC/wiki/metaRTC8-Successfully-Adapts-to-RTOS)
+
+
 
 ## metaRTC VS KVS
 [MetaRTC-vs-Amazon-Kinesis-Video-Streams-(KVS)-WebRTC-SDK](https://github.com/metartc/metaRTC/wiki/MetaRTC-vs-Amazon-Kinesis-Video-Streams-(KVS)-WebRTC-SDK) 
