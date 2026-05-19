@@ -8,7 +8,9 @@
 
 
 
-## metaRTC VS KVS
+## metaRTC Embedded Competitive Advantage
+
+[One-codebase,-compatible-with-three-platforms-(RTOS-Linux-Android)](https://github.com/metartc/metaRTC/wiki/One-codebase,-compatible-with-three-platforms-(RTOS-Linux-Android))  
 [MetaRTC-vs-Amazon-Kinesis-Video-Streams-(KVS)-WebRTC-SDK](https://github.com/metartc/metaRTC/wiki/MetaRTC-vs-Amazon-Kinesis-Video-Streams-(KVS)-WebRTC-SDK) 
 
 ## metaRTC Tutorial
